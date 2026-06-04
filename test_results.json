@@ -1,0 +1,30 @@
+{
+  "shifts": [
+    {
+      "step": 100,
+      "peak": 0.36,
+      "baseline": 0.0,
+      "detected": true,
+      "ratio": 125.4
+    },
+    {
+      "step": 250,
+      "peak": 1.14,
+      "baseline": 0.0,
+      "detected": true,
+      "ratio": 101583.2
+    },
+    {
+      "step": 400,
+      "peak": 1.69,
+      "baseline": 0.0,
+      "detected": true,
+      "ratio": 26573.8
+    }
+  ],
+  "detected": 3,
+  "steady_variance": 0.122607,
+  "transient_variance": 0.357892,
+  "ratio": 2.9,
+  "final_loss": 6.707
+}
